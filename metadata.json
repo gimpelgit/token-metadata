@@ -1,0 +1,30 @@
+{
+  "name": "My Super Token",
+  "symbol": "MST",
+  "description": "Это мой первый образовательный токен на Solana. Создан для изучения.",
+  "image": "https://raw.githubusercontent.com/gimpelgit/token-metadata/main/token-image.png",
+  "external_url": "https://github.com/gimpelgit",
+  "attributes": [
+    {
+      "trait_type": "Purpose",
+      "value": "Educational"
+    },
+    {
+      "trait_type": "Blockchain",
+      "value": "Solana"
+    },
+    {
+      "trait_type": "Network",
+      "value": "Devnet"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/gimpelgit/token-metadata/main/token-image.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
